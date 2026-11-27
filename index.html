@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calculadora del rulo</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Rulo">
+<meta name="theme-color" content="#0a5cff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -25,6 +29,9 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-app
 h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
 h2{font-weight:800;font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
 .lead{margin:0;color:var(--mute);max-width:62ch}
+.brand{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.brand img{width:clamp(56px,8vw,76px);height:clamp(56px,8vw,76px);border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--blue)}
+.brand h1{margin:0}
 .top{border-bottom:10px solid var(--blue);padding-bottom:20px}
 .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
@@ -86,7 +93,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 </head>
 <body>
 <header class="band top"><div class="wrap">
-<h1>Calculadora del rulo</h1>
+<div class="brand"><img src="img/logo.jpg" alt="Logo de la calculadora" width="76" height="76"><h1>Calculadora del rulo</h1></div>
 <p class="lead">Dólar oficial → dólar cripto (USDs) en ARQ → pesos. Cargá los tres precios del momento y te dice si la vuelta conviene, cuánto ganás y desde qué precio deja de convenir.</p>
 </div></header>
 
